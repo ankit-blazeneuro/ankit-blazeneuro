@@ -24,7 +24,7 @@ Building things from the CPU up, and from the database to the browser.
 |---|---|
 | [**BlazeNeuro**](https://blazeneuro.com) | Live AI/ML SaaS platform |
 | **Vidya School ERP** | Full-stack school management system |
-| **Dam Flood Intelligence Platform** | ML and hydrological risk system for Indian dams (SIH project, Pench Dam pilot) |
+| **Dam Flood Intelligence Platform** | ML and hydrological risk system for Indian dams |
 | **IRIS** | Personal AI assistant |
 | **Electron IDE** | Lightweight cross-platform IDE with Python integration |
 | **OSM Map Server** | Self-hosted OpenStreetMap tile server and renderer, written in C |
